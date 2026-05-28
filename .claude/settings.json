@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "pre-push": [
+      "bash .claude/hooks/block-force-push.sh"
+    ],
+    "pre-commit": [
+      "bash .claude/hooks/block-env-commit.sh",
+      "bash .claude/hooks/run-lint.sh"
+    ]
+  }
+}
